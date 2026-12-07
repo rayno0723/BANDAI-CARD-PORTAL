@@ -1,0 +1,16 @@
+{
+  "name": "萬代卡牌資料庫",
+  "short_name": "萬代卡牌",
+  "description": "航海王 OPTCG、UNION ARENA、鋼彈 GCG 卡表與組牌工具入口。非官方網站。",
+  "lang": "zh-TW",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
