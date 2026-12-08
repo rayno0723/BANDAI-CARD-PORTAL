@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // 名稱必須跟 Cloudflare 上的 Worker 名稱一致
+  "name": "bandai-card-portal",
+  "compatibility_date": "2026-12-03",
+  "observability": {
+    "enabled": true
+  },
+  // 整個 repo 根目錄就是網站（排除項目見 .assetsignore）
+  "assets": {
+    "directory": "."
+  },
+  // 非 main 分支（PR）的建置會跑 `npx wrangler preview`，需要這個區塊（可為空）
+  "previews": {}
+}

@@ -1,0 +1,8 @@
+# 不上傳到 Cloudflare 的檔案（_headers 會被 Cloudflare 讀取套用，不會公開）
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+wrangler.jsonc
+README.md
