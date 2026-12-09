@@ -1,5 +1,5 @@
 // 入口頁離線快取：頁面網路優先，失敗時用快取
-const CACHE = 'bandai-portal-v2';
+const CACHE = 'bandai-portal-v3';
 const ASSETS = ['./', 'index.html', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
