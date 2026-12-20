@@ -27,6 +27,8 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html, body { min-height: 100%; }
+    /* 手機防雙擊誤縮放：touch-action 會套用到所有子元素，雙指縮放仍可用 */
+    html { touch-action: manipulation; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft JhengHei", sans-serif;
       background: var(--bg);
